@@ -78,12 +78,12 @@
 			<Static Contain='CMD_POPUP_WINDOW' PopupTag='002' Left='-235' Top='-229' Width='78' Height='163' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='400' ImageTop='145' ImageWidth='20' ImageHeight='20'>
 				<!-- 每行裁剪到滑块的中间取值区，整行点击会提交同一个倍速。 -->
 				<Static Left='12' Top='2' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
-					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1999' MaxValue='2001' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
-					<Label Text='2.0×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='2999' MaxValue='3001' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='3.0×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
 				</Static>
 				<Static Left='12' Top='25' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
-					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1749' MaxValue='1751' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
-					<Label Text='1.75×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1999' MaxValue='2001' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='2.0×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
 				</Static>
 				<Static Left='12' Top='48' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
 					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1499' MaxValue='1501' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
