@@ -1,12 +1,12 @@
 <Static Left='0' Top='0' Width='138' Height='24' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='400' ImageTop='145' ImageWidth='20' ImageHeight='20'>
 	<Button CmdID='ID_CAPTION_SELECT_MENU' Left='2' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label Text='$CARE_VIDEO_SUBTITLES' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
+		<Label Text='$CARE_VIDEO_SUBTITLES' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
 	</Button>
 	<Button CmdID='CMD_POPUPMENU_AUDIO_LANG' Left='47' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label Text='$CARE_VIDEO_AUDIO_TRACK' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
+		<Label Text='$CARE_VIDEO_AUDIO_TRACK' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
 	</Button>
 	<Button CmdID='CMD_POPUP_WINDOW' PopupTag='002' Tooltip='$CARE_VIDEO_PLAY_SPEED' Left='92' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
+		<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
 	</Button>
 </Static>
 <Button Tooltip='$CARE_MAIN_MUTE' CmdID='ID_AUDIO_MUTE' Left='142' Top='0' Width='32' Height='24' ImageLeft='400' ImageTop='114'/>
