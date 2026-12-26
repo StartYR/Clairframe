@@ -73,11 +73,37 @@
 				<Static Left='-310' Top='-24' Width='274' Height='24' VisParentMaxWidth='920'>
 					#include<VideoControls.xml>
 				</Static>
+			</Static>
 
-				<Static Contain='CMD_POPUP_WINDOW' PopupTag='002' Left='-310' Top='-117' Width='208' Height='52' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='400' ImageTop='145' ImageWidth='20' ImageHeight='20'>
-					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='12' Top='8' Width='184' Height='12' MinValue='500' MaxValue='2000' LeftMargin='4' RightMargin='4' ImageLeft='430' ImageTop='170' BackImageLeft='430' BackImageTop='185' ImageWidth='36' ImageHeight='12' ThumbImageLeft='470' ThumbImageTop='170' ThumbWidth='12' ThumbHeight='12'/>
-					<Label Text='0.5×' Left='12' Top='24' Width='36' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='13' TextColor='0xCCCCCC' VertAlignment='1'/>
-					<Label Text='2.0×' Left='160' Top='24' Width='36' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='13' TextColor='0xCCCCCC' HoriAlignment='2' VertAlignment='1'/>
+			<Static Contain='CMD_POPUP_WINDOW' PopupTag='002' Left='-235' Top='-229' Width='78' Height='163' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='400' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+				<!-- 每行裁剪到滑块的中间取值区，整行点击会提交同一个倍速。 -->
+				<Static Left='12' Top='2' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1999' MaxValue='2001' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='2.0×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='25' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1749' MaxValue='1751' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='1.75×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='48' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1499' MaxValue='1501' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='1.5×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='71' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='1249' MaxValue='1251' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='1.25×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='94' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='999' MaxValue='1001' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='1.0×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='117' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='749' MaxValue='751' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='0.75×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+				</Static>
+				<Static Left='12' Top='140' Width='54' Height='20' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='425' ImageTop='145' ImageWidth='20' ImageHeight='20'>
+					<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-204' Top='0' Width='288' Height='20' MinValue='499' MaxValue='501' LeftMargin='8' RightMargin='8' ImageLeft='425' ImageTop='145' BackImageLeft='425' BackImageTop='145' ImageWidth='20' ImageHeight='20' ThumbImageLeft='425' ThumbImageTop='145' ThumbWidth='12' ThumbHeight='20'/>
+					<Label Text='0.5×' Left='0' Top='0' Width='54' Height='20' FontName='#DEFAULT_UI_FONT' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
 				</Static>
 			</Static>
 		</Control>
