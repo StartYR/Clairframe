@@ -1,0 +1,2 @@
+<Button Tooltip='$CARE_MAIN_MUTE' CmdID='ID_AUDIO_MUTE' Left='0' Top='0' Width='32' Height='24' ImageLeft='400' ImageTop='114'/>
+<Slider CmdID='CMD_VOLUME_CTRL' Cursor='HAND' Left='36' Top='2' Width='96' Height='20' LeftMargin='8' RightMargin='8' ImageLeft='400' ImageTop='30' BackImageLeft='400' BackImageTop='10' OverImageLeft='400' OverImageTop='50' ImageWidth='100' ImageHeight='20' ThumbImageLeft='450' ThumbImageTop='70' ThumbWidth='12' ThumbHeight='20'/>

@@ -1,13 +1,8 @@
-<Static Left='0' Top='0' Width='138' Height='24' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='400' ImageTop='145' ImageWidth='20' ImageHeight='20'>
-	<Button CmdID='ID_CAPTION_SELECT_MENU' Left='2' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label Text='$CARE_VIDEO_SUBTITLES' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
-	</Button>
-	<Button CmdID='CMD_POPUPMENU_AUDIO_LANG' Left='47' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label Text='$CARE_VIDEO_AUDIO_TRACK' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
-	</Button>
-	<Button CmdID='CMD_POPUP_WINDOW' PopupTag='002' Tooltip='$CARE_VIDEO_PLAY_SPEED' Left='92' Top='0' Width='44' Height='24' ImageLeft='380' ImageTop='485'>
-		<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' PushTextColor='0xCCCCCC' HoriAlignment='1' VertAlignment='1'/>
-	</Button>
-</Static>
-<Button Tooltip='$CARE_MAIN_MUTE' CmdID='ID_AUDIO_MUTE' Left='142' Top='0' Width='32' Height='24' ImageLeft='400' ImageTop='114'/>
-<Slider CmdID='CMD_VOLUME_CTRL' Cursor='HAND' Left='178' Top='2' Width='96' Height='20' LeftMargin='8' RightMargin='8' ImageLeft='400' ImageTop='30' BackImageLeft='400' BackImageTop='10' OverImageLeft='400' OverImageTop='50' ImageWidth='100' ImageHeight='20' ThumbImageLeft='450' ThumbImageTop='70' ThumbWidth='12' ThumbHeight='20'/>
+<Button CmdID='CMD_POPUP_WINDOW' PopupTag='#SPEEDTAG' Tooltip='$CARE_VIDEO_PLAY_SPEED' Left='4' Top='0' Width='48' Height='48' ImageLeft='144' ImageTop='830'/>
+<!-- 倍速文字依次绘制投影、描边和前景。 -->
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='3' Top='4' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0x484848' HoriAlignment='1' VertAlignment='1'/>
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='1' Top='1' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0x505050' HoriAlignment='1' VertAlignment='1'/>
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='0' Top='2' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0x505050' HoriAlignment='1' VertAlignment='1'/>
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='2' Top='2' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0x505050' HoriAlignment='1' VertAlignment='1'/>
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='1' Top='3' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0x505050' HoriAlignment='1' VertAlignment='1'/>
+<Label CmdID='CMD_PLAY_SPEED_MESSAGE' Text='%s×' Left='1' Top='2' Width='54' Height='44' FontName='Segoe UI' FontSize='18' FontBold='1' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>

@@ -1,0 +1,31 @@
+<Static Contain='CMD_POPUP_WINDOW' PopupTag='#SPEEDTAG' Left='#MENULEFT' Top='-288' Width='78' Height='210' VisParentMinWidth='#MENUMIN' VisParentMaxWidth='#MENUMAX' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+	<!-- 滑块头仅在当前倍速等于档位时覆盖整行，裁剪区同时限定点击取值。 -->
+	<Static Left='0' Top='0' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='2999' MaxValue='3001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='3.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='30' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1999' MaxValue='2001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='2.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='60' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1499' MaxValue='1501' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='1.5×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='90' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1249' MaxValue='1251' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='1.25×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='120' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='999' MaxValue='1001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='1.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='150' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='749' MaxValue='751' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='0.75×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+	<Static Left='0' Top='180' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
+		<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='499' MaxValue='501' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
+		<Label Text='0.5×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
+	</Static>
+</Static>

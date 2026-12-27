@@ -32,8 +32,8 @@
 <StringTable Name='$CARE_CONTROL_TAB_VIEW' String='{$CP0=VIEW$}{$CP936=显示$}{$CP950=顯示$}'/>
 <StringTable Name='$CARE_CONTROL_TAB_WINDOW' String='{$CP0=Window$}{$CP936=窗口$}{$CP950=視窗$}'/>
 <StringTable Name='$CARE_GUIDE_BTNTIP' String='{$CP0=Click to start$}{$CP936=点击开始使用$}{$CP950=點擊開始使用$}'/>
-<StringTable Name='$CARE_GUIDE_TEXT' String='{$CP0=Click the logo below to start$}{$CP936=点击下方图标开始使用$}{$CP950=點擊下方標識開始使用$}'/>
-<StringTable Name='$CARE_GUIDE_TEXT_PLAYING' String='{$CP0=On Screen Control is not enabled$}{$CP936=未启用图层式皮肤输出$}{$CP950=未啟用圖層式面板輸出$}'/>
+<StringTable Name='$CARE_GUIDE_DIRECT3D11_FIRST' String='{$CP0=Skin failed to load. Direct3D 11 rendering is off. Path:$}{$CP936=皮肤加载失败，未开启Direct3D 11渲染，操作路径：$}{$CP950=面板載入失敗，未開啟Direct3D 11渲染，操作路徑：$}'/>
+<StringTable Name='$CARE_GUIDE_DIRECT3D11_SECOND' String='{$CP0=Options (F5) → General → Advanced Skin → On-screen skin → Method → Use Direct3D 11$}{$CP936=选项 (F5) → 基本 → 进阶皮肤 → 在画面上输出皮肤 → 方式 → 选择「使用 Direct3D 11」$}{$CP950=選項 (F5) → 基本 → 進階面板 → 在畫面上輸出面板 → 方式 → 選擇「使用 Direct3D 11」$}'/>
 <StringTable Name='$CARE_MAIN_CAP_AUDIO' String='{$CP0=Record Audio$}{$CP936=录制音频$}{$CP950=錄製音訊$}'/>
 <StringTable Name='$CARE_MAIN_CAP_IMAGE' String='{$CP0=Capture Image$}{$CP936=截图$}{$CP950=擷圖$}'/>
 <StringTable Name='$CARE_MAIN_CLOSE-REOPEN' String='{$CP0=Close|Reopen$}{$CP936=关闭|重载$}{$CP950=關閉|重載$}'/>
@@ -94,3 +94,5 @@
 <StringTable Name='$CARE_VIDEO_SUBTITLES' String='{$CP0=Subs$}{$CP936=字幕$}{$CP950=字幕$}'/>
 <StringTable Name='$CARE_VIDEO_AUDIO_TRACK' String='{$CP0=Audio$}{$CP936=音轨$}{$CP950=音軌$}'/>
 <StringTable Name='$CARE_VIDEO_PLAY_SPEED' String='{$CP0=Speed$}{$CP936=倍速$}{$CP950=倍速$}'/>
+<StringTable Name='$CARE_VIDEO_ENTER_FULLSCREEN' String='{$CP0=Fullscreen$}{$CP936=全屏$}{$CP950=全螢幕$}'/>
+<StringTable Name='$CARE_VIDEO_EXIT_FULLSCREEN' String='{$CP0=Exit fullscreen$}{$CP936=退出全屏$}{$CP950=退出全螢幕$}'/>

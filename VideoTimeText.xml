@@ -1,0 +1,5 @@
+<Static Left='#TIMELEFT' Top='#TIMETOP' Width='172' Height='24' VertCenter='1'>
+	<Label Align='Left' CmdID='CMD_CURRENTTIME_MESSAGE' Enabled='1' FontName='Segoe UI' FontSize='#TIMESIZE' FontBold='1' TextColor='#TIMECOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+	<Label Align='Left' Text=' / ' FontName='Segoe UI' FontSize='#TIMESIZE' FontBold='1' TextColor='#TIMECOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+	<Label Align='Left' CmdID='CMD_TOTALTIME_MESSAGE' FontName='Segoe UI' FontSize='#TIMESIZE' FontBold='1' TextColor='#TIMECOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+</Static>

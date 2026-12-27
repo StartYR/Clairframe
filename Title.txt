@@ -1,1 +1,1 @@
-{$CP0=Carefree 2.6 Prototype$}{$CP936=轻尘 2.6 测试版$}{$CP950=輕塵 2.6 測試版$}
+{$CP0=Clairframe$}{$CP936=映简$}{$CP950=映簡$}

@@ -22,82 +22,70 @@
 	<MainSkinAreaOscInside Image='main.png'>
 		#include<common.xml #LOGOVAR1=Image #LOGOVAR2=Dummy #LOGOVAR3=Dummy>
 		<Control>
-			<Static Align='Top' IsTitleBar='1' Height='32' LeftMargin='1' RightMargin='1' ImageLeft='660' ImageTop='170' ImageWidth='10' ImageHeight='32'>
-				<Static Left='0' Top='0' Width='-126' Height='32'>
-					<Layout Align='Left' Width='8'/>
-					<Label Align='Left' Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0xFFFFFF' Width='1' AutoSize='1' VertAlignment='1'/>
-					<Layout Align='Left' Width='10'/>
-					<Label Align='Client' CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' VertAlignment='1'/>
-				</Static>
-				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='1' Left='-118' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='120'/>
-				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='2' Left='-118' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='150'/>
-				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='3' Left='-118' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='180'/>
-				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='4' Left='-118' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='210'/>
-				<Button Tooltip='$CARE_MAIN_MIN-MINI_WINDOW' CmdID='CMD_MIN_WINDOW' AltCmdID='ID_SCREENSIZE_MIN' Left='-88' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='90'/>
-				<Button Tooltip='$CARE_MAIN_MAX-FULL' CmdID='CMD_MAX_WINDOW' AltCmdID='CMD_FULL_WINDOW' Left='-60' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='30'/>
-				<Button Tooltip='$CARE_MAIN_RESTORE' CmdID='CMD_RESTORE_WINDOW' Left='-60' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='60'/>
-				<Button Tooltip='$CARE_MAIN_EXIT' CmdID='ID_APP_EXIT' Left='-32' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='0'/>
+			<Static Align='Top' IsTitleBar='1' Height='40'>
+				<Image Left='11' Top='11' Width='18' Height='18' ImageLeft='682' ImageTop='652' ImageWidth='18' ImageHeight='18'/>
+				#include<VideoTitle.xml>
+				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='1' Left='-156' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='120'/>
+				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='2' Left='-156' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='150'/>
+				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='3' Left='-156' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='180'/>
+				<Button Tooltip='$CARE_MAIN_ONTOP_CYCLE' CmdID='ID_ETC_NEXTONTOP' AltCmdID='CMD_POPUPMENU_ETC_ONTOP' AutoVisible='4' Left='-156' Top='4' Width='28' Height='28' ImageLeft='300' ImageTop='210'/>
+				<Button Tooltip='$CARE_MAIN_MIN-MINI_WINDOW' CmdID='CMD_MIN_WINDOW' AltCmdID='ID_SCREENSIZE_MIN' Left='-126' Top='0' Width='42' Height='40' ImageLeft='0' ImageTop='790'/>
+				<Button Tooltip='$CARE_MAIN_MAX-FULL' CmdID='CMD_MAX_WINDOW' AltCmdID='CMD_FULL_WINDOW' Left='-84' Top='0' Width='42' Height='40' ImageLeft='0' ImageTop='710'/>
+				<Button Tooltip='$CARE_MAIN_RESTORE' CmdID='CMD_RESTORE_WINDOW' Left='-84' Top='0' Width='42' Height='40' ImageLeft='0' ImageTop='750'/>
+				<Button Tooltip='$CARE_MAIN_EXIT' CmdID='ID_APP_EXIT' Left='-42' Top='0' Width='42' Height='40' ImageLeft='0' ImageTop='670'/>
 			</Static>
 
-			<Static Align='Bottom' Height='140' LeftMargin='1' RightMargin='1' ImageLeft='660' ImageTop='26' ImageWidth='10' ImageHeight='132'>
-				<Static State='CMD_ON_MEDIA_PLAY' Left='36' Top='2' Width='-36' Height='32' VisParentMinWidth='384'>
-					<Label Align='Left' CmdID='CMD_CURRENTTIME_MESSAGE' Enabled='1' FontName='Microsoft YaHei' FontSize='24' TextColor='0xFFFFFF' Width='1' AutoSize='1' VertAlignment='1'/>
-					<Label Align='Left' Text=' / ' FontName='Microsoft YaHei' FontSize='24' TextColor='0xFFFFFF' Width='1' AutoSize='1' VertAlignment='1'/>
-					<Label Align='Left' CmdID='CMD_TOTALTIME_MESSAGE' FontName='Microsoft YaHei' FontSize='24' TextColor='0xFFFFFF' Width='1' AutoSize='1' VertAlignment='1'/>
+			<Static Align='Bottom' Height='140'>
+				<Static State='CMD_ON_MEDIA_PLAY' Left='34' Top='8' Width='324' Height='24' VisParentMinWidth='611'>
+					#include<VideoDetails.xml #DETAILLEFT=4 #DETAILTOP=4 #DETAILCOLOR=0x484848>
+					#include<VideoDetails.xml #DETAILLEFT=2 #DETAILTOP=1 #DETAILCOLOR=0x505050>
+					#include<VideoDetails.xml #DETAILLEFT=1 #DETAILTOP=2 #DETAILCOLOR=0x505050>
+					#include<VideoDetails.xml #DETAILLEFT=3 #DETAILTOP=2 #DETAILCOLOR=0x505050>
+					#include<VideoDetails.xml #DETAILLEFT=2 #DETAILTOP=3 #DETAILCOLOR=0x505050>
+					#include<VideoDetails.xml #DETAILLEFT=2 #DETAILTOP=2 #DETAILCOLOR=0xFFFFFF>
 				</Static>
-
 				<Slider CmdID='CMD_TIMEBAR_CTRL' Cursor='HAND' Left='32' Top='-104' Width='-32' Height='20' VisParentMinWidth='359' LeftMargin='8' RightMargin='8' ImageLeft='400' ImageTop='30' AltImageLeft='400' AltImageTop='10' BackImageLeft='400' BackImageTop='10' OverImageLeft='400' OverImageTop='50' ImageWidth='100' ImageHeight='20' ThumbImageLeft='400' ThumbImageTop='70' ThumbWidth='16' ThumbHeight='20' RepeatAImageLeft='400' RepeatAImageTop='90' RepeatBImageLeft='425' RepeatBImageTop='90' RepeatImageWidth='24' RepeatImageHeight='20' BookmarkImageLeft='450' BookmarkImageTop='90' SeamlessImageLeft='475' SeamlessImageTop='90'/>
 
-				<Button Tooltip='$CARE_WINDOW_CONTROL' CmdID='ID_CONTROL_BOX_WINDOW' Left='20' Top='-72' Width='48' Height='48' VisParentMinWidth='480' ImageLeft='150' ImageTop='50'/>
-
-				<Button Tooltip='$CARE_MAIN_CLOSE-REOPEN' CmdID='CMD_MEDIA_CLOSE' AltCmdID='ID_REOPEN' Left='-120' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='0' ImageTop='100'/>
+				<Button Tooltip='$CARE_WINDOW_CONTROL' CmdID='ID_CONTROL_BOX_WINDOW' Left='-120' Top='-72' Width='48' Height='48' HoriCenter='1' VisParentMinWidth='799' ImageLeft='150' ImageTop='50'/>
 				<Button Tooltip='$CARE_MAIN_PLAY_PREV-BACK' CmdID='ID_PROCESS_PREV' AltCmdID='ID_PLAYBACK_5SEC_BACK' Left='-64' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='0' ImageTop='200'/>
 				<Button Tooltip='$CARE_MAIN_PLAY_PLAY' CmdID='CMD_MEDIA_PLAY' Left='0' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='0' ImageTop='0'/>
 				<Button Tooltip='$CARE_MAIN_PLAY_PAUSE' CmdID='CMD_MEDIA_PAUSE' Left='0' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='0' ImageTop='50'/>
 				<Button Tooltip='$CARE_MAIN_PLAY_NEXT-FORW' CmdID='ID_PROCESS_NEXT' AltCmdID='ID_PLAYBACK_5SEC_FORW' Left='64' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='0' ImageTop='150'/>
-				<Button Tooltip='$CARE_MAIN_PLAY_LIST-CYCLE' CmdID='ID_PLAYLIST_WINDOW' AltCmdID='CMD_POPUP_USER_MENU' AltUserMenuName='CycleModeMenu' Left='120' Top='-72' Width='48' Height='48' HoriCenter='1' ImageLeft='150' ImageTop='200'/>
+				<Button Tooltip='$CARE_MAIN_PLAY_LIST-CYCLE' CmdID='ID_PLAYLIST_WINDOW' AltCmdID='CMD_POPUP_USER_MENU' AltUserMenuName='CycleModeMenu' Left='120' Top='-72' Width='48' Height='48' HoriCenter='1' VisParentMinWidth='799' ImageLeft='150' ImageTop='200'/>
 
-				<!-- 窄窗口将选轨、倍速和音量放到播放按钮下方。 -->
-				<Static Left='-310' Top='-60' Width='274' Height='24' VisParentMinWidth='919'>
-					#include<VideoControls.xml>
+				<Static State='CMD_ON_MEDIA_PLAY' Left='34' Top='-72' Width='176' Height='48' VisParentMinWidth='611'>
+					#include<VideoTime.xml>
 				</Static>
-				<Static Left='-310' Top='-24' Width='274' Height='24' VisParentMaxWidth='920'>
-					#include<VideoControls.xml>
+				<Static State='CMD_ON_MEDIA_PLAY' Left='34' Top='2' Width='176' Height='32' VisParentMaxWidth='612'>
+					#include<VideoTimeSmall.xml>
+				</Static>
+
+				<!-- 选轨先隐藏，音量隐藏后倍速靠右排列。 -->
+				<Static Left='-350' Top='-72' Width='100' Height='48' VisParentMinWidth='1003'>
+					<Button CmdID='CMD_POPUPMENU_AUDIO_LANG' Tooltip='$CARE_VIDEO_AUDIO_TRACK' Align='Right' Width='48' Height='48' AutoVisible='1' ImageLeft='288' ImageTop='830'/>
+					<Layout Align='Right' Width='4'/>
+					<Button CmdID='CMD_POPUPMENU_CAPTION_LANG' Tooltip='$CARE_VIDEO_SUBTITLES' Align='Right' Width='48' Height='48' AutoVisible='1' ImageLeft='0' ImageTop='830'/>
+				</Static>
+				<Static Left='-250' Top='-72' Width='56' Height='48' VisParentMinWidth='683'>
+					#include<VideoControls.xml #SPEEDTAG=002>
+				</Static>
+				<Static Left='-112' Top='-72' Width='56' Height='48' VisParentMinWidth='411' VisParentMaxWidth='684'>
+					#include<VideoControls.xml #SPEEDTAG=003>
+				</Static>
+				<Static Left='-194' Top='-60' Width='132' Height='24' VisParentMinWidth='683'>
+					#include<VideoVolume.xml>
+				</Static>
+				<Static State='CMD_OFF_FULLSCREEN' Left='-54' Top='-72' Width='48' Height='48' VisParentMinWidth='299'>
+					<Button Tooltip='$CARE_VIDEO_ENTER_FULLSCREEN' CmdID='ID_FULLSCREEN' Left='0' Top='0' Width='48' Height='48' ImageLeft='432' ImageTop='830'/>
+				</Static>
+				<Static State='CMD_ON_FULLSCREEN' Left='-54' Top='-72' Width='48' Height='48' VisParentMinWidth='299'>
+					<Button Tooltip='$CARE_VIDEO_EXIT_FULLSCREEN' CmdID='ID_FULLSCREEN' Left='0' Top='0' Width='48' Height='48' ImageLeft='0' ImageTop='878'/>
 				</Static>
 			</Static>
 
 			<ImageReplace Image='SpeedMenu.png' AlphaMode='1'>
-				<Static Contain='CMD_POPUP_WINDOW' PopupTag='002' Left='-235' Top='-276' Width='78' Height='210' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-					<!-- 滑块头仅在当前倍速等于档位时覆盖整行，裁剪区同时限定点击取值。 -->
-					<Static Left='0' Top='0' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='2999' MaxValue='3001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='3.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='30' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1999' MaxValue='2001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='2.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='60' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1499' MaxValue='1501' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='1.5×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='90' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='1249' MaxValue='1251' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='1.25×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='120' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='999' MaxValue='1001' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='1.0×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='150' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='749' MaxValue='751' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='0.75×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-					<Static Left='0' Top='180' Width='78' Height='30' LeftMargin='1' RightMargin='1' TopMargin='1' BottomMargin='1' ImageLeft='0' ImageTop='0' ImageWidth='20' ImageHeight='20'>
-						<Slider CmdID='CMD_SPEED_CTRL' Cursor='HAND' Left='-358' Top='0' Width='544' Height='30' MinValue='499' MaxValue='501' LeftMargin='8' RightMargin='8' ImageLeft='0' ImageTop='0' BackImageLeft='0' BackImageTop='0' ImageWidth='20' ImageHeight='20' ThumbImageLeft='0' ThumbImageTop='20' ThumbWidth='176' ThumbHeight='30'/>
-						<Label Text='0.5×' Left='0' Top='0' Width='78' Height='30' FontName='Microsoft YaHei' FontSize='14' TextColor='0xFFFFFF' HoriAlignment='1' VertAlignment='1'/>
-					</Static>
-				</Static>
+				#include<VideoSpeedMenu.xml #SPEEDTAG=002 #MENULEFT=-261 #MENUMIN=683 #MENUMAX=65535>
+				#include<VideoSpeedMenu.xml #SPEEDTAG=003 #MENULEFT=-123 #MENUMIN=411 #MENUMAX=684>
 			</ImageReplace>
 		</Control>
 	</MainSkinAreaOscInside>

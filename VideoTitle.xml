@@ -1,0 +1,21 @@
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0x484848' Left='37' Top='6' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x484848' Left='139' Top='8' Width='-162' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<!-- 在白色文字下方绘制一像素描边。 -->
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0x505050' Left='35' Top='3' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='137' Top='5' Width='-164' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0x505050' Left='34' Top='4' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='136' Top='6' Width='-165' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0x505050' Left='36' Top='4' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='138' Top='6' Width='-163' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0x505050' Left='35' Top='5' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='137' Top='7' Width='-164' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label Text='PotPlayer' FontName='Microsoft YaHei' FontSize='18' FontBold='1' TextColor='0xFFFFFF' Left='35' Top='4' Width='90' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0xFFFFFF' Left='137' Top='6' Width='-164' Height='32' VertAlignment='1' VisParentMinWidth='683'/>
+
+<!-- 窄窗口将文件名移到图标右侧。 -->
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x484848' Left='37' Top='8' Width='-162' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='35' Top='5' Width='-164' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='34' Top='6' Width='-165' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='36' Top='6' Width='-163' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0x505050' Left='35' Top='7' Width='-164' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>
+<Label CmdID='CMD_TITLE_MESSAGE' UsingScroll='1' ScrollDistance='1' ScrollInterval='50' FontName='Microsoft YaHei' FontSize='14' FontBold='1' TextColor='0xFFFFFF' Left='35' Top='6' Width='-164' Height='32' VertAlignment='1' VisParentMaxWidth='684'/>

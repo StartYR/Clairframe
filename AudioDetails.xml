@@ -1,0 +1,7 @@
+<Static Left='#DETAILLEFT' Top='#DETAILTOP' Width='320' Height='20'>
+	<Label Align='Left' CmdID='CMD_AUDIO_BIT_RATE_MESSAGE' Text='%s kb/s' FontName='Segoe UI' FontSize='12' FontBold='1' TextColor='#DETAILCOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+	<Layout Align='Left' Width='8'/>
+	<Label Align='Left' CmdID='CMD_AUDIO_OUT_SAMPLE_RATE_K_MESSAGE' Text='%s kHz' FontName='Segoe UI' FontSize='12' FontBold='1' TextColor='#DETAILCOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+	<Layout Align='Left' Width='8'/>
+	<Label Align='Left' CmdID='CMD_AUDIO_CODEC_TYPE_MESSAGE' FontName='Segoe UI' FontSize='12' FontBold='1' TextColor='#DETAILCOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+</Static>

@@ -1,0 +1,5 @@
+<Static Left='#DETAILLEFT' Top='#DETAILTOP' Width='320' Height='20'>
+	<Label Align='Left' CmdID='CMD_VIDEO_CODEC_SIZE_MESSAGE' FontName='Segoe UI' FontSize='12' FontBold='1' TextColor='#DETAILCOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+	<Layout Align='Left' Width='8'/>
+	<Label Align='Left' CmdID='CMD_FILE_TYPE_MESSAGE' FontName='Segoe UI' FontSize='12' FontBold='1' TextColor='#DETAILCOLOR' Width='1' AutoSize='1' VertAlignment='1'/>
+</Static>
